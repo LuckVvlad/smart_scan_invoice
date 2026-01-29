@@ -1,0 +1,44 @@
+# Fichiers de compilation Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Symboles de debug Windows
+build/windows/
+
+# Fichiers de configuration spécifiques à l'IDE
+.history/
+.vscode/
+.idea/
+*.iml
+
+# Fichiers de configuration sensibles (Supabase keys, etc.)
+.env.info
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Firebase (si tu ne l'utilises plus, tu peux ignorer ces fichiers)
+lib/firebase_options.dart
+
+# Dossiers de dépendances extraits (comme celui vu dans ton contexte)
+firebase_cpp_sdk_windows/
+extracted/
+
+# Divers
+node_modules/
+package-lock.json
+
+# Fichiers de certificats/clés de signature (Android/iOS)
+*.keystore
+*.jks
+*.p12
+*.pem

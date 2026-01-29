@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "885287416",
+    "project_id": "smart-scan-invoice",
+    "storage_bucket": "smart-scan-invoice.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:885287416:android:f7d2df0ecd2624db1b4e0d",
+        "android_client_info": {
+          "package_name": "com.example.smart_scan_invoice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJoka0yFs4XnkTXL6LQYtcabTse4p6znU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
